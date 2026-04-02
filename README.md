@@ -1,21 +1,6 @@
-<div align="center">
+# Ivo Aglio
 
-```typescript
-const ivo = {
-  name: "Ivo Aglio",
-  role: "Web Developer & Automation",
-  focus: ["Business Websites", "Web Apps", "Process Automation"],
-  stack: ["React", "Astro", "Node.js", "TypeScript", "REST APIs", "Databases"],
-  passion: "Building cool stuff for real businesses",
-  coffee: true,
-};
-```
-
-</div>
-
----
-
-### 👋 Hola, soy Ivo
+### 👋 Hola
 
 Desarrollo sitios web para negocios y aplicaciones web modernas. Me especializo en integrar APIs, automatizar procesos y construir soluciones escalables con código limpio.
 
